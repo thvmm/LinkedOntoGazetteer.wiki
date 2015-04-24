@@ -1,4 +1,4 @@
-### Welcome to the LinkedOntoGazetteer!
+### Welcome to the [LinkedOntoGazetteer](http://mgeo00.cloudapp.net:8880/linkedOntoGazetteerWeb/)!
 
 ***
 
