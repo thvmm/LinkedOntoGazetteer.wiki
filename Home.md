@@ -4,7 +4,6 @@
 
 The LinkedOntoGazetteer, or LOG project, is an ontological gazetteer built upon the data sources available in the Web of Data.
 
-***
 # 1. API
 
 For access the LOG data we created a API that exposes several endpoints. Following we present a brief documentations about the exposed services and some usage examples.
@@ -104,3 +103,38 @@ For access the LOG data we created a API that exposes several endpoints. Followi
         + _placeId_ - Place identifier
     + **Endpoint:** _/api/place/id/adjacentList/{placeId}_
     + **Return:** Adjacent list of the places.
+
+
+# 1.2. Usage samples
+
+1.2.1 Sample 1 - Search by place name
+
+	import  requests , json
+	baseUrl = "http://sandwich.lbd.dcc.ufmg.br:8080/linkedOntoGazetteerWeb/"
+	apiService = "api/place/name/"
+	placeName = "BH"
+	url = baseUrl + apiService + placeName
+
+	r = requests.get(url)
+
+	#Print  response  body  text
+	print r.text
+
+1.2.2 Sample 2 - Search by place name
+
+	import requests, json
+	baseUrl = "http://sandwich.lbd.dcc.ufmg.br:8080/linkedOntoGazetteerWeb/"
+
+	apiService = "api/place/name/" 
+	placeName = "BH"
+
+	url = baseUrl + apiService + placeName
+	r = requests.get(url)
+
+	#Print the request status --- 200 is OK
+	print "REQUEST STATUS:" + str(r.status_code)
+
+	results = r.json()['results']
+
+	for result in results:
+			print "DBPedia ID: " + str(result['dbpediaId']) + "\t\tGeoNames ID: " + str(result['geonamesId']) + "\t\tFreebase ID: " + str(result['freebaseId'])
