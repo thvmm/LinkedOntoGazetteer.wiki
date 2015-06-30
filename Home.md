@@ -6,7 +6,7 @@ The LinkedOntoGazetteer, or LOG project, is an ontological gazetteer built upon 
 
 # 1. API
 
-For access the LOG data we created a API that exposes several endpoints. Following we present a brief documentations about the exposed services and some usage examples. Currently our application is deployed on: [http://sandwich.lbd.dcc.ufmg.br:8080/linkedOntoGazetteerWeb/](http://sandwich.lbd.dcc.ufmg.br:8080/linkedOntoGazetteerWeb/), if you want to explore the contents access: [http://aqui.io/log](http://aqui.io/log)
+For access the LOG data we created a API that exposes several endpoints. Following we present a brief documentations about the exposed services and some usage examples. Currently our application is deployed on: [http://sandwich.lbd.dcc.ufmg.br:8080/linkedOntoGazetteerWeb/](http://sandwich.lbd.dcc.ufmg.br:8080/linkedOntoGazetteerWeb/), if you want to explore the contents access: [http://aqui.io/log](http://aqui.io/log).
 
 # 1.1. Methods Documentation
 
