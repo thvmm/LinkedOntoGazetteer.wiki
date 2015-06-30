@@ -98,3 +98,9 @@ For access the LOG data we created a API that exposes several endpoints. Followi
     + **Endpoint**: _/api/place/name/adjacentList/{name}_
     + **Return**: Adjacent lists of the places named _name_.
     
++ **retrievePlaceAdjacentList(Long placeId):** Retrieve the graph-adjacent list of a place identified by _placeId_. Equivalent Gremlin query:
+	`g.v(placeId).both.filter{it.in('type').has('entityType', 'PLACE').hasNext()}.gather`
+    + **Parameters:**
+        + _placeId_ - Place identifier
+    + **Endpoint:** _/api/place/id/adjacentList/{placeId}_
+    + **Return:** Adjacent list of the places.
