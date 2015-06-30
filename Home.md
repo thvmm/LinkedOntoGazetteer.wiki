@@ -5,7 +5,7 @@
 The LinkedOntoGazetteer, or LOG project, is an ontological gazetteer built upon the data sources available in the Web of Data.
 
 ***
-## 1. API
+# 1. API
 
 For access the LOG data we created a API that exposes several endpoints. Following we present a brief documentations about the exposed services and some usage examples.
 
